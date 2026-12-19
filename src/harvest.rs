@@ -25,7 +25,7 @@ pub struct Marker {
 }
 
 /// The result of harvesting a file: its markers, Typst's warnings and
-/// project-local dependencies.
+/// project-local dependencies, plus whether it read the date.
 #[derive(Debug, Clone)]
 pub struct Harvest {
     /// Every `metadata()` marker found, in document order.
@@ -34,6 +34,10 @@ pub struct Harvest {
     pub warnings: Vec<Diagnostic>,
     /// Project-local files read during evaluation (relative to root).
     pub dependencies: Vec<PathBuf>,
+    /// Whether this world was asked for today's date, including during
+    /// comemo validation. If true, skip storing this result in a disk cache
+    /// that does not track the clock. Mirrors [`World::today_was_read`].
+    pub today_was_read: bool,
 }
 
 impl Harvest {
@@ -101,6 +105,7 @@ pub fn harvest(world: &World) -> Result<Harvest, HarvestError> {
         markers,
         warnings,
         dependencies,
+        today_was_read: world.today_was_read(),
     })
 }
 

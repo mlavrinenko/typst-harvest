@@ -31,6 +31,15 @@ Typst-free `HVal` tree. The `World` and value tree are re-exported from
 [`typst-world`](https://crates.io/crates/typst-world); this crate adds the
 harvesting step on top.
 
+### Caching harvests
+
+`Harvest::today_was_read` reports whether the world was asked for today's date,
+including during Typst's in-process cache validation. Skip storing results with
+this flag set in a disk cache that does not track the clock. `batch_harvest`
+reports the flag separately for each item. Before harvesting again with the same
+world, call `world.reset_time()` to clear the flag and refresh the clock on the
+next read.
+
 ### Warnings and eval errors
 
 `Harvest::warnings` holds the warnings Typst raised while evaluating. A file

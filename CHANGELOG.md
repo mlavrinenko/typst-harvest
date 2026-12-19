@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-19
+
+### Added
+
+- **Breaking:** `Harvest` gains the `today_was_read` field. Both `harvest` and
+  `batch_harvest` report whether the item's world was asked for today's date,
+  including during comemo validation. Set the field in struct literals, or
+  use `..` in destructuring patterns that do not need it.
+
+### Changed
+
+- Require `typst-world` 0.5.9 and Typst 0.15.1 or later compatible versions.
+
 ## [0.6.0] - 2026-10-07
 
 ### Added

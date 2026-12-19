@@ -3,10 +3,10 @@ algorithm: blake3
 groups:
   api-docs:
     source:
-      src/lib.rs: 201e7405dcfa9056e3829422b48e3f4d6e718aa49dd13396cf62dbb65e4d9d89
+      src/lib.rs: 22cfcdd3dd40725f3bbde7698870d9a07cbd133d511787b42c363c02ea682b74
     dependents:
-      README.md: 35a5b2800b7c74afd8ca4e2d9261003bf962cbb88df15f30ae46601649f36949
-      www/index.html: 9867fec274bc09803abbdd88c4b8fa13937863638feadea739edcd0022ad914c
+      README.md: a2fac0f8f32d812d5303a11075814835b6549364ded784b83004deb1cc7c0eb8
+      www/index.html: 6711d914edc1dcb890fd0ece208ad6ae47620a7644b42752a8be7f7dfdcf52c3
   dev-docs:
     source:
       Justfile: 0118e28b5d15f56f40542d2bdb23544845ce364dcc0cf139546a1c69d78b33d2
@@ -20,6 +20,6 @@ groups:
       CONTRIBUTING.md: f209a5101ad655f48f8b789e3b722d30a1802b23ce9ec38068e438a2e07b1d17
   release-notes:
     source:
-      Cargo.toml: 64efd906332a99e1627cce8b0ddf0bb44cb0d05343f6057831f2751502a899f8
+      Cargo.toml: 6fefc70ef94d08dcc21f5a732362859684c5ec9efacb8328c3b74053dad3364e
     dependents:
-      CHANGELOG.md: 9b2c23c1990c86d4a2c92de7301a343a3b2683c8c211af51ac0fa992f4656aaf
+      CHANGELOG.md: edaa401d2390c92c2bd3416cf9ec958a59a92a9aab954bcc8172e421c39895ee

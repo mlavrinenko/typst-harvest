@@ -27,7 +27,8 @@ use crate::{Harvest, HarvestError, HarvestWorld, harvest};
 /// The returned `Vec` has exactly `items.len()` entries in the same order as
 /// `items`: slot `i` holds the result for `items[i]`. This is a batch, not a
 /// transaction — a `build` or eval failure for one item lands as an `Err` in
-/// exactly that item's slot and does not abort or skip the others.
+/// exactly that item's slot and does not abort or skip the others. Each
+/// success carries its own world's [`Harvest::today_was_read`] flag.
 ///
 /// # Examples
 ///

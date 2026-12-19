@@ -4,7 +4,8 @@
 //! [`typst::World`] and the Typst-free [`HVal`] value tree. This crate adds the
 //! harvesting step: it evaluates a `.typ` file with [`typst_eval::eval`] (never
 //! layout or render) and collects the `metadata()` markers it emits, projected
-//! to the [`HVal`] tree.
+//! to the [`HVal`] tree. [`Harvest::today_was_read`] lets callers skip storing
+//! clock-dependent results in a persistent cache.
 //!
 //! ```no_run
 //! use typst_harvest::{HarvestWorld, harvest};

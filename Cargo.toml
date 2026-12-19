@@ -3,25 +3,25 @@ members = [] # Add sub-crate paths here as the project grows
 
 [package]
 name = "typst-harvest"
-version = "0.6.0"
+version = "0.7.0"
 edition = "2024"
-rust-version = "1.85"
+rust-version = "1.92"
 description = "Labelled metadata-marker harvesting for Typst documents, on top of typst-world — a substrate for file-based tools that use Typst as a data medium"
 license = "MIT"
 repository = "https://github.com/mlavrinenko/typst-harvest"
 keywords = ["typst", "metadata", "extraction", "eval"]
 categories = ["development-tools"]
-include = ["/src/", "/LICENSE*", "/README.md", "/CHANGELOG.md"]
+include = ["/src/", "/tests/", "/LICENSE*", "/README.md", "/CHANGELOG.md"]
 
 [lib]
 name = "typst_harvest"
 path = "src/lib.rs"
 
 [dependencies]
-typst-world = "0.5.0"
-typst = "0.15"
-typst-eval = "0.15"
-typst-library = "0.15"
+typst-world = "0.5.9"
+typst = "0.15.1"
+typst-eval = "0.15.1"
+typst-library = "0.15.1"
 comemo = "0.5"
 thiserror = "2"
 rayon = { version = "1", optional = true }
